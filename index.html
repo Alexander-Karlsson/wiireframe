@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wiireframe.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <script src="./js/cubeCanvasAnimation.js" defer></script>
+  <script src="/js/contactForm.js" defer></script>
+  <script src="./js/headerBehaviour.js" defer></script>
+  <script src="./js/themeToggle.js" defer></script>
+  <script src="./js/langToggle.js" defer></script>
+  <script src="./js/fadeInOnScroll.js" defer></script>
+</head>
+<body>
+    <header id="site-header">
+        <div class="header-inner">
+            <a href="#hero" class="header-logo">Wiireframe.</a>
+            <div class="header-controls">
+                <button class="lang-btn" id="lang-toggle-btn">EN</button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+
+    <!-- Background rotating cube -->
+    <canvas id="hero-bg-cube" width="700" height="700"></canvas>
+
+    <!-- Main content -->
+    <div class="hero-content">
+      <div class="hero-logo-row">
+        <h1 class="hero-logo">Wiireframe.</h1>
+      </div>
+      <p class="hero-tagline"
+   data-en="Thoughtful <span class=&quot;accent&quot;>design</span>. Clean <span class=&quot;accent&quot;>code</span>. Real <span class=&quot;accent&quot;>results</span>."
+   data-sv="Genomtänkt <span class=&quot;accent&quot;>design</span>. Ren <span class=&quot;accent&quot;>kod</span>. Verkliga <span class=&quot;accent&quot;>resultat</span>.">
+</p>
+      
+      <a href="#contact" class="hero-btn"
+      data-en="Get in touch <span class=&quot;arrow&quot;&gt></span>"
+        data-sv="Kontakta oss <span class=&quot;arrow&quot;&gt></span>">
+      </a>
+    </div>
+
+    <!-- Corner: bottom left -->
+    <div class="corner corner-bl">Based in Sweden 🇸🇪</div>
+
+    <!-- Corner: bottom right — scroll indicator -->
+    <div class="corner corner-br">
+      <span class="scroll-line"></span>
+      Scroll
+    </div>
+
+  </section>
+
+  <!-- ─── SERVICES (placeholder) ─── -->
+  <section id="services">
+     <div class="service-slide">
+      <div class="container">
+      <p class="service-slide-num">Services — 01 / 02</p>
+      <h3 class="service-slide-title fade-in" 
+      data-en="Web Development"
+      data-sv="Webb-utveckling">
+      </h3>
+      <p class="service-slide-body fade-in"
+      data-en="Fast, accessible, and scalable websites and web applications — from a sharp landing page to a complex platform. Every project is delivered with intentional design, clean code, and an eye for the details that make the difference."
+      data-sv="Snabba, tillgängliga och skalbara webbplatser och webbapplikationer — från en skarp landningssida till en komplex plattform. Varje projekt levereras med avsiktligt design, ren kod och ett öga för detaljerna som gör skillnaden.">
+      </p>
+      </div>
+      <span class="service-slide-index">01 — 02</span>
+    </div>
+ 
+    <div class="service-slide">
+      <div class="container">
+      <p class="service-slide-num">Services — 02 / 02</p>
+      <h3 class="service-slide-title fade-in"
+      data-en="Systems Development"
+      data-sv="System-utveckling">
+      </h3>
+      <p class="service-slide-body fade-in"
+      data-en="Custom digital systems built to solve real problems. We work with modern architecture and proven technologies to deliver solutions that last — and that scale as your business grows."
+      data-sv="Anpassade digitala system byggda för att lösa verkliga problem. Vi arbetar med modern arkitektur och bevisade teknologier för att leverera lösningar som håller — och som skalar när ditt företag växer.">
+      </p>
+      </div>
+      <span class="service-slide-index">02 — 02</span>
+    </div>
+  </section>
+
+  <!-- ─── WORK (placeholder) ─── -->
+  <section id="work">
+    <p>// work — coming soon</p>
+  </section>
+
+  <!-- ─── CONTACT FORM ─── -->
+  <section id="contact">
+  <div class="contact-inner">
+    <p class="contact-label"
+    data-en="Contact"
+    data-sv="Kontakt">
+    </p>
+    <h2 class="contact-heading fade-in"
+    data-en="Let's build something."
+    data-sv="Låt oss skapa något.">
+    </h2>
+    <form
+      class="contact-form"
+      action="https://formspree.io/f/xeedjejq"
+      method="POST"
+      id="contact-form"
+    >
+      <div class="form-field">
+        <label for="name" data-en="Name" data-sv="Namn"></label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+      </div>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+      </div>
+      <div class="form-field">
+        <label for="message" data-en="Message" data-sv="Meddelande"></label>
+        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+      </div>
+      <button type="submit" class="contact-submit"
+      data-en="Send message <span class=&quot;arrow&quot;&gt;></span>"
+      data-sv="Skicka meddelande <span class=&quot;arrow&quot;&gt;></span>">
+        
+      </button>
+      <p class="form-success" id="form-success">✓ Message sent — We'll be in touch.</p>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
