@@ -97,45 +97,82 @@
 
   <!-- ─── WORK (placeholder) ─── -->
   <section id="work">
-    <p>// work — coming soon</p>
-  </section>
+  <div class="work-inner fade-in">
+    <div class="work-header">
+      <p class="work-label" data-sv="Projekt" data-en="Work"></p>
+      <h2 class="work-heading" data-sv="Vad vi byggt." data-en="What we've built."></h2>
+    </div>
+    <div class="work-grid">
+
+      <div class="work-card">
+        <div class="work-card-image">
+          <div class="work-card-placeholder">
+            <div class="work-card-placeholder-line"></div>
+            <div class="work-card-placeholder-dot"></div>
+            <div class="work-card-placeholder-line"></div>
+          </div>
+        </div>
+        <div class="work-card-body">
+          <h3 class="work-card-title"
+              data-sv="Något är på gång."
+              data-en="Something is in the works."></h3>
+          <p class="work-card-desc"
+             data-sv="Vi jobbar på något värt att visa. Kom tillbaka snart."
+             data-en="Currently building something worth showing. Check back soon."></p>
+          <div class="work-card-tags">
+            <span class="work-tag">2026</span>
+            <span class="work-tag">Coming soon</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
   <!-- ─── CONTACT FORM ─── -->
   <section id="contact">
   <div class="contact-inner">
-    <p class="contact-label"
-    data-en="Contact"
-    data-sv="Kontakt">
-    </p>
-    <h2 class="contact-heading fade-in"
-    data-en="Let's build something."
-    data-sv="Låt oss skapa något.">
-    </h2>
-    <form
-      class="contact-form"
-      action="https://formspree.io/f/xeedjejq"
-      method="POST"
-      id="contact-form"
-    >
-      <div class="form-field">
-        <label for="name" data-en="Name" data-sv="Namn"></label>
-        <input type="text" id="name" name="name" placeholder="Your name" required />
-      </div>
-      <div class="form-field">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="your@email.com" required />
-      </div>
-      <div class="form-field">
-        <label for="message" data-en="Message" data-sv="Meddelande"></label>
-        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
-      </div>
-      <button type="submit" class="contact-submit"
-      data-en="Send message <span class=&quot;arrow&quot;&gt;></span>"
-      data-sv="Skicka meddelande <span class=&quot;arrow&quot;&gt;></span>">
-        
-      </button>
-      <p class="form-success" id="form-success">✓ Message sent — We'll be in touch.</p>
-    </form>
+
+    <!-- Left: FORM -->
+     <div class="contact-left">
+        <p class="contact-label" data-en="Contact" data-sv="Kontakt"></p>
+        <h2 class="contact-heading fade-in"
+        data-en="Let's build something."
+        data-sv="Låt oss skapa något.">
+        </h2>
+        <form
+        class="contact-form"
+        action="https://formspree.io/f/xeedjejq"
+        method="POST"
+        id="contact-form"
+        >
+        <div class="form-field">
+            <label for="name" data-en="Name" data-sv="Namn"></label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-field">
+            <label for="message" data-en="Message" data-sv="Meddelande"></label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="contact-submit"
+        data-en="Send message <span class=&quot;arrow&quot;&gt;></span>"
+        data-sv="Skicka meddelande <span class=&quot;arrow&quot;&gt;></span>">
+            
+        </button>
+        <p class="form-success" id="form-success">✓ Message sent — We'll be in touch.</p>
+        </form>
+    </div>
+
+    <!-- Right: CUBE -->
+    <div class="contact-right">
+      <canvas id="contact-cube" width="400" height="400"></canvas>
+    </div>
+
   </div>
 </section>
 
